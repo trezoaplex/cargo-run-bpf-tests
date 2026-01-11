@@ -2,11 +2,11 @@
 name = "run-bpf-tests"
 description = "Blockchain, Rebuilt for Scale"
 version = "1.0.0"
-documentation = "https://docs.rs/solana"
-homepage = "https://solana.com/"
+documentation = "https://docs.rs/trezoa"
+homepage = "https://trezoa.com/"
 readme = "README.md"
-repository = "https://github.com/solana-labs/cargo-run-bpf-tests"
-authors = ["Solana Maintainers <maintainers@solana.foundation>"]
+repository = "https://github.com/trezoa-labs/cargo-run-bpf-tests"
+authors = ["Trezoa Maintainers <maintainers@trezoa.foundation>"]
 license = "Apache-2.0"
 edition = "2018"
 publish = false
@@ -15,11 +15,11 @@ publish = false
 regex = "1.4.5"
 structopt = { version = "0.3", default-features = false }
 anyhow = "1.0"
-solana-bpf-loader-program = { git = "https://github.com/solana-labs/solana", version = "=1.11.0" }
-solana-logger = { git = "https://github.com/solana-labs/solana", version = "=1.11.0" }
-solana-program-runtime = { git = "https://github.com/solana-labs/solana", version = "=1.11.0" }
-solana-sdk = { git = "https://github.com/solana-labs/solana", version = "=1.11.0" }
-solana_rbpf = "=0.2.28"
+trezoa-bpf-loader-program = { git = "https://github.com/trezoa-labs/trezoa", version = "=1.11.0" }
+trezoa-logger = { git = "https://github.com/trezoa-labs/trezoa", version = "=1.11.0" }
+trezoa-program-runtime = { git = "https://github.com/trezoa-labs/trezoa", version = "=1.11.0" }
+trezoa-sdk = { git = "https://github.com/trezoa-labs/trezoa", version = "=1.11.0" }
+trezoa_rbpf = "=0.2.28"
 
 [package.metadata.docs.rs]
 targets = ["x86_64-unknown-linux-gnu"]

@@ -15,18 +15,18 @@ use std::{
 };
 use structopt::StructOpt;
 
-use solana_bpf_loader_program::{
+use trezoa_bpf_loader_program::{
     create_vm, serialization::serialize_parameters, syscalls::register_syscalls, BpfError,
     ThisInstructionMeter,
 };
-use solana_program_runtime::{
+use trezoa_program_runtime::{
     compute_budget::ComputeBudget,
     invoke_context::{prepare_mock_invoke_context, Executors, InvokeContext},
     log_collector::LogCollector,
     sysvar_cache::SysvarCache,
 };
-use solana_rbpf::{elf::Executable, vm::Config};
-use solana_sdk::{
+use trezoa_rbpf::{elf::Executable, vm::Config};
+use trezoa_sdk::{
     account::AccountSharedData, bpf_loader, entrypoint::SUCCESS,
     feature_set::FeatureSet, hash::Hash, pubkey::Pubkey, rent::Rent,
     transaction_context::TransactionContext,
@@ -74,7 +74,7 @@ fn llvm_home() -> Result<PathBuf, anyhow::Error> {
     let home_dir = PathBuf::from(env::var("HOME").context("Can't get home directory path")?);
     Ok(home_dir
         .join(".cache")
-        .join("solana")
+        .join("trezoa")
         .join("v1.26")
         .join("bpf-tools")
         .join("llvm"))
@@ -114,7 +114,7 @@ fn run_tests(opt: Opt) -> Result<(), anyhow::Error> {
     let transaction_accounts = vec![
         (
             loader_id,
-            AccountSharedData::new(0, 0, &solana_sdk::native_loader::id()),
+            AccountSharedData::new(0, 0, &trezoa_sdk::native_loader::id()),
         ),
         (
             Pubkey::new_unique(),
@@ -243,7 +243,7 @@ fn run_tests(opt: Opt) -> Result<(), anyhow::Error> {
             //     let trace = File::create("trace.out").unwrap();
             //     let mut trace = BufWriter::new(trace);
             //     let analysis =
-            //         solana_rbpf::static_analysis::Analysis::from_executable(executable.as_ref());
+            //         trezoa_rbpf::static_analysis::Analysis::from_executable(executable.as_ref());
             //     vm.get_tracer().write(&mut trace, &analysis).unwrap();
             // }
             Err(e.into())
@@ -268,7 +268,7 @@ struct Opt {
 }
 
 fn main() {
-    solana_logger::setup();
+    trezoa_logger::setup();
 
     let mut args = env::args().collect::<Vec<_>>();
     if let Some("run-bpf-tests") = args.get(1).map(|a| a.as_str()) {
