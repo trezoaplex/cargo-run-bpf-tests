@@ -647,7 +647,7 @@ dependencies = [
  "futures-io",
  "futures-task",
  "memchr",
- "pin-project-lite",
+ "pin-trezoa-lite",
  "pin-utils",
  "slab",
 ]
@@ -812,7 +812,7 @@ checksum = "1ff4f84919677303da5f147645dbea6b1881f368d03ac84e1dc09031ebd7b2c6"
 dependencies = [
  "bytes",
  "http",
- "pin-project-lite",
+ "pin-trezoa-lite",
 ]
 
 [[package]]
@@ -849,7 +849,7 @@ dependencies = [
  "httparse",
  "httpdate",
  "itoa",
- "pin-project-lite",
+ "pin-trezoa-lite",
  "socket2",
  "tokio",
  "tower-service",
@@ -1192,7 +1192,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d4fd5641d01c8f18a23da7b6fe29298ff4b55afcccdf78973b24cf3175fee32e"
 
 [[package]]
-name = "pin-project-lite"
+name = "pin-trezoa-lite"
 version = "0.2.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e0a7ae3ac2f1173085d398531c705756c94a4c56843785df85a60c1a0afac116"
@@ -1439,7 +1439,7 @@ dependencies = [
  "log",
  "mime",
  "percent-encoding",
- "pin-project-lite",
+ "pin-trezoa-lite",
  "rustls",
  "rustls-pemfile",
  "serde",
@@ -1713,7 +1713,7 @@ dependencies = [
 [[package]]
 name = "trezoa-bpf-loader-program"
 version = "1.11.0"
-source = "git+https://github.com/trezoa-labs/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
+source = "git+https://github.com/trezoa-team/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
 dependencies = [
  "bincode",
  "byteorder",
@@ -1731,7 +1731,7 @@ dependencies = [
 [[package]]
 name = "trezoa-frozen-abi"
 version = "1.11.0"
-source = "git+https://github.com/trezoa-labs/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
+source = "git+https://github.com/trezoa-team/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
 dependencies = [
  "bs58",
  "bv",
@@ -1752,7 +1752,7 @@ dependencies = [
 [[package]]
 name = "trezoa-frozen-abi-macro"
 version = "1.11.0"
-source = "git+https://github.com/trezoa-labs/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
+source = "git+https://github.com/trezoa-team/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1763,7 +1763,7 @@ dependencies = [
 [[package]]
 name = "trezoa-logger"
 version = "1.11.0"
-source = "git+https://github.com/trezoa-labs/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
+source = "git+https://github.com/trezoa-team/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
 dependencies = [
  "env_logger",
  "lazy_static",
@@ -1773,7 +1773,7 @@ dependencies = [
 [[package]]
 name = "trezoa-measure"
 version = "1.11.0"
-source = "git+https://github.com/trezoa-labs/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
+source = "git+https://github.com/trezoa-team/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
 dependencies = [
  "log",
  "trezoa-sdk",
@@ -1782,7 +1782,7 @@ dependencies = [
 [[package]]
 name = "trezoa-metrics"
 version = "1.11.0"
-source = "git+https://github.com/trezoa-labs/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
+source = "git+https://github.com/trezoa-team/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
 dependencies = [
  "crossbeam-channel",
  "gethostname",
@@ -1795,7 +1795,7 @@ dependencies = [
 [[package]]
 name = "trezoa-program"
 version = "1.11.0"
-source = "git+https://github.com/trezoa-labs/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
+source = "git+https://github.com/trezoa-team/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
 dependencies = [
  "base64 0.13.0",
  "bincode",
@@ -1837,7 +1837,7 @@ dependencies = [
 [[package]]
 name = "trezoa-program-runtime"
 version = "1.11.0"
-source = "git+https://github.com/trezoa-labs/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
+source = "git+https://github.com/trezoa-team/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
 dependencies = [
  "base64 0.13.0",
  "bincode",
@@ -1860,7 +1860,7 @@ dependencies = [
 [[package]]
 name = "trezoa-sdk"
 version = "1.11.0"
-source = "git+https://github.com/trezoa-labs/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
+source = "git+https://github.com/trezoa-team/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
 dependencies = [
  "assert_matches",
  "base64 0.13.0",
@@ -1910,7 +1910,7 @@ dependencies = [
 [[package]]
 name = "trezoa-sdk-macro"
 version = "1.11.0"
-source = "git+https://github.com/trezoa-labs/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
+source = "git+https://github.com/trezoa-team/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
 dependencies = [
  "bs58",
  "proc-macro2",
@@ -1922,7 +1922,7 @@ dependencies = [
 [[package]]
 name = "trezoa-zk-token-sdk"
 version = "1.11.0"
-source = "git+https://github.com/trezoa-labs/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
+source = "git+https://github.com/trezoa-team/trezoa#7402878628c87863ffe14d5c245e6f7b132f818c"
 dependencies = [
  "aes-gcm-siv",
  "arrayref",
@@ -2090,7 +2090,7 @@ dependencies = [
  "mio",
  "num_cpus",
  "once_cell",
- "pin-project-lite",
+ "pin-trezoa-lite",
  "socket2",
  "winapi",
 ]
@@ -2115,7 +2115,7 @@ dependencies = [
  "bytes",
  "futures-core",
  "futures-sink",
- "pin-project-lite",
+ "pin-trezoa-lite",
  "tokio",
  "tracing",
 ]
@@ -2142,7 +2142,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5d0ecdcb44a79f0fe9844f0c4f33a342cbcbb5117de8001e6ba0dc2351327d09"
 dependencies = [
  "cfg-if",
- "pin-project-lite",
+ "pin-trezoa-lite",
  "tracing-attributes",
  "tracing-core",
 ]
